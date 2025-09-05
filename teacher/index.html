@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mentor Mentee — Login</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="centered-card">
+    <img src="assets/logo.png" alt="Logo" class="logo" onerror="this.style.display='none'"/>
+    <h1>Teacher Login</h1>
+
+    <form id="loginForm">
+      <label>
+        Email
+        <input type="email" name="email" id="email" required />
+      </label>
+      <label>
+        Username
+        <input type="text" name="username" id="username" required />
+      </label>
+      <label>
+        Password
+        <input type="password" name="password" id="password" required minlength="4" />
+      </label>
+
+      <div class="row">
+        <button type="submit" class="btn primary">Login</button>
+        <button type="button" id="demoBtn" class="btn">Use Demo Account</button>
+      </div>
+      <p id="msg" class="small muted"></p>
+    </form>
+  </main>
+
+  <script src="js/login.js"></script>
+</body>
+</html>

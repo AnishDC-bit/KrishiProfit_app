@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Home — Students & Analytics</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="topbar">
+    <div class="brand">Mentor Mentee</div>
+    <div class="top-actions">
+      <a href="dashboard.html" class="btn small">Dashboard</a>
+      <button id="logoutBtn" class="btn small">Logout</button>
+    </div>
+  </nav>
+
+  <div class="container single">
+    <main>
+      <h2>Students</h2>
+      <div class="panel">
+        <button id="addStudentBtn" class="btn">Add Student</button>
+        <table id="studentsTable" class="table">
+          <thead>
+            <tr><th>#</th><th>Name</th><th>Email</th><th>Performance</th><th>Actions</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <div class="panel">
+        <h3>Analytics (simple)</h3>
+        <div id="analytics" class="analytics-grid">
+          <div class="analytic-item">
+            <h4>Average Score</h4>
+            <p id="avgScore">-</p>
+          </div>
+          <div class="analytic-item">
+            <h4>Students At Risk</h4>
+            <p id="atRisk">-</p>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    // simple logout reuse
+    document.getElementById('logoutBtn').addEventListener('click', () => {
+      localStorage.removeItem('currentUser');
+      location.href = 'index.html';
+    });
+  </script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<Foundry>
+<VM>
+<VMId type="string">52 e8 15 fd a3 97 75 14-ad ea 76 ba 44 5e 21 7e</VMId>
+<ClientMetaData>
+<clientMetaDataAttributes/>
+<HistoryEventList/></ClientMetaData>
+<vmxPathName type="string">anish.vmx</vmxPathName></VM></Foundry>

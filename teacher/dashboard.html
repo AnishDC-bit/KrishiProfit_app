@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dashboard — Mentor Mentee</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+</head>
+<body>
+  <nav class="topbar">
+    <div class="brand">Mentor Mentee</div>
+    <div class="top-actions">
+      <span id="welcomeText"></span>
+      <button id="logoutBtn" class="btn small">Logout</button>
+    </div>
+  </nav>
+
+  <div class="container">
+    <aside class="sidebar">
+      <a href="home.html" class="nav-link">Home</a>
+      <a href="schedule.html" class="nav-link">Schedule</a>
+      <a href="message.html" class="nav-link">Messages</a>
+    </aside>
+
+    <section class="main">
+      <h2>Dashboard</h2>
+
+      <div class="cards">
+        <div class="card">
+          <h3 id="studentsCount">0</h3>
+          <p>Students</p>
+        </div>
+        <div class="card">
+          <h3 id="upcomingCount">0</h3>
+          <p>Upcoming Meetings</p>
+        </div>
+        <div class="card">
+          <h3 id="unreadCount">0</h3>
+          <p>Unread Messages</p>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>Quick Actions</h3>
+        <div class="actions">
+          <a href="schedule.html" class="btn">Create Schedule</a>
+          <a href="message.html" class="btn">Open Messages</a>
+          <a href="home.html" class="btn">View Students</a>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>Recent Messages</h3>
+        <ul id="recentMsgs" class="list"></ul>
+      </div>
+    </section>
+  </div>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

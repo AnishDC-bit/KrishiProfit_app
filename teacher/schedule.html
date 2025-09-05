@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Schedule — Mentor Mentee</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="topbar">
+    <div class="brand">Mentor Mentee</div>
+    <div class="top-actions">
+      <a href="dashboard.html" class="btn small">Dashboard</a>
+      <button id="logoutBtn" class="btn small">Logout</button>
+    </div>
+  </nav>
+
+  <div class="container single">
+    <main>
+      <h2>Create Meeting</h2>
+      <div class="panel">
+        <form id="schedForm">
+          <label>Title<input required id="title" /></label>
+          <label>Date & Time<input type="datetime-local" id="datetime" required /></label>
+          <label>Place<input id="place" required /></label>
+          <div class="row">
+            <button class="btn primary" type="submit">Save</button>
+            <button type="button" id="notifyBtn" class="btn">Notify Everyone</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="panel">
+        <h3>Upcoming Meetings</h3>
+        <ul id="meetingsList" class="list"></ul>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/schedule.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+name: login_signup_app
+description: A new Flutter project.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+    
+
+  # Flutter packages
+  cupertino_icons: ^1.0.2
+  flutter_localizations:
+    sdk: flutter
+
+  # Third-party packages
+  url_launcher: ^6.1.14
+  carousel_slider: 4.1.1
+  image_picker: ^1.0.7
+  google_fonts: ^6.1.0
+  http: ^1.2.1
+  shared_preferences: ^2.2.2
+  
+
+dependency_overrides:
+  carousel_slider: 4.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - web/icons/farmer.jpg
+    - web/icons/buyer.jpg
+    - web/icons/admin.jpg
+    - web/icons/bg1.jpeg

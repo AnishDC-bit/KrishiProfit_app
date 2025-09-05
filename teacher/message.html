@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Messages — Mentor Mentee</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="topbar">
+    <div class="brand">Mentor Mentee</div>
+    <div class="top-actions">
+      <a href="dashboard.html" class="btn small">Dashboard</a>
+      <button id="logoutBtn" class="btn small">Logout</button>
+    </div>
+  </nav>
+
+  <div class="container single">
+    <main>
+      <h2>Messages</h2>
+      <div class="panel">
+        <form id="composeForm">
+          <label>To (student name)
+            <input id="to" placeholder="All or name" />
+          </label>
+          <label>Message
+            <textarea id="body" required rows="3"></textarea>
+          </label>
+          <div class="row">
+            <button class="btn primary" type="submit">Send</button>
+            <button type="button" id="markAllRead" class="btn">Mark All Read</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="panel">
+        <h3>Inbox</h3>
+        <ul id="inbox" class="list"></ul>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/message.js"></script>
+</body>
+</html>
